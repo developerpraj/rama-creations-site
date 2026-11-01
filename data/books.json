@@ -94,5 +94,29 @@
         "alt": "Full Cover"
       }
     ]
+  },
+  {
+    "id": "investments",
+    "title": "The Magic of Investing",
+    "ageLabel": "Ages 7+",
+    "ageFilter": "ages-7",
+    "shortDescription": "Join Nova and Pip, her clever robot companion, on a thrilling cosmic journey across the galaxy!",
+    "fullDescription": "<p></p><p>Join Nova and Pip, her clever robot companion, on a thrilling cosmic journey across the galaxy! From building a space Lemonade Bot and discovering the magic of compounding Star Seeds to steering clear of shiny financial traps, this interactive storybook and coloring guide translates <b>35 powerful principles of investing and wealth building</b> into fun, bite-sized lessons for young explorers.   </p><p>Designed for meaningful screen-free bonding, <i>The Magic of Investing</i> bridges the gap between imaginative play and essential life skills.   </p><p><b>What’s Inside:</b>   </p><ul><li><p><b>Engaging Sci-Fi Fables &amp; Coloring Art:</b> Original, easy-to-read stories paired with custom full-page illustrations to color.   </p></li><li><p><b>The Captain’s Log:</b> Built-in guidance for parents and elders featuring <i>The Deeper Code</i>, <i>Space Fable vs. Fact</i>, and real-world <i>Fun Facts</i> to spark rich conversations about saving, patience, and long-term thinking.   </p></li><li><p><b>Real-World Money Concepts Made Simple:</b> Kid-friendly adventures covering stocks, bonds, real estate, diversification, emergency funds, and avoiding debt.   </p></li><li><p><b>Interactive Puzzles &amp; Reflection Logs:</b> Includes the <i>Asteroid Belt Maze</i>, creative sketching corners, and guided journal pages to lock in every lesson.   </p></li></ul><p>Empower the young explorer in your life with the tools, patience, and mindset to build a bright, secure future!   </p><p><i>-theramacreations.com</i> </p><br><p></p>",
+    "themeColor": null,
+    "buyLink": "https://www.amazon.com/dp/B0HQ1J64XP",
+    "images": [
+      {
+        "src": "assets/covers/investments/01-book_investments_FrontCover_Only_8.5x11.0.jpg",
+        "alt": "Book Investments Frontcover Only 8.5X11.0"
+      },
+      {
+        "src": "assets/covers/investments/02-book_investments_BackCover_Only_8.5x11.0.jpg",
+        "alt": "Book Investments Backcover Only 8.5X11.0"
+      },
+      {
+        "src": "assets/covers/investments/03-book_investments_FullCover_ActualSize_8.5x11.0.jpg",
+        "alt": "Book Investments Fullcover Actualsize 8.5X11.0"
+      }
+    ]
   }
 ]
